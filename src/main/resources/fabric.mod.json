@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "zobrist-radial",
+	"version": "${version}",
+	"name": "Zobrist Radial",
+	"description": "One key for the menus of every mod that opts in: hold it for a wheel, tap it for the last menu.",
+	"authors": [
+		"zobrist"
+	],
+	"license": "Unlicense",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.benzobrist.radial.client.ZobristRadialClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"mixins": [
+		"zobrist-radial.mixins.json"
+	]
+}

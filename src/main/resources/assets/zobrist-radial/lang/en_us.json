@@ -1,0 +1,7 @@
+{
+  "key.category.zobrist-radial.zobrist-radial": "Zobrist Radial",
+  "key.zobrist-radial.open": "Open Mod Menu / Hold for Wheel",
+
+  "zobrist-radial.hint.hold": "Hold %s to choose a menu",
+  "zobrist-radial.hint.none": "No installed mod uses this menu key"
+}

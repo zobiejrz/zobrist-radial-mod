@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "zobrist-radial-gametest",
+	"version": "1.0.0",
+	"name": "Zobrist Radial game tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"dev.benzobrist.radial.gametest.client.RadialClientTest"
+		],
+		"zobrist-radial": [
+			"dev.benzobrist.radial.gametest.client.TestMenuScreen::openMenu"
+		]
+	},
+	"custom": {
+		"zobrist-radial": {
+			"icon": "minecraft:compass"
+		}
+	}
+}
